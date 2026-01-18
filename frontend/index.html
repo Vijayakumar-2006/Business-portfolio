@@ -16,6 +16,86 @@
 
     <!-- External CSS -->
     <link rel="stylesheet" href="styles/style.css">
+    <style>
+        /* Christmas/New Year Special Offer Styling */
+        .special-offer-section {
+            background: linear-gradient(135deg, #166534, #14532d);
+            /* Christmas Green Gradient */
+            color: white;
+            padding: 4rem 1rem;
+            margin: 2rem 0;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(22, 101, 52, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .special-offer-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 20%),
+                radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 20%);
+            pointer-events: none;
+        }
+
+        .special-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            color: #fff;
+        }
+
+        .special-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        .special-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 16px;
+            padding: 2rem;
+            flex: 1 1 300px;
+            max-width: 350px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .special-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .special-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+        }
+
+        .special-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.8rem;
+            font-weight: 700;
+            color: #fbbf24;
+            /* Gold color for heading */
+        }
+
+        .special-card p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+            color: #f0fdf4;
+            line-height: 1.5;
+        }
+    </style>
 </head>
 
 <body>
@@ -94,6 +174,30 @@
                             src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80">
                         <h3>Classic Chinos</h3>
 
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Year / Christmas Special Offers -->
+        <section class="container" style="margin-bottom: 3rem;">
+            <div class="special-offer-section">
+                <h2 class="special-title">🎄 Christmas & New Year Specials ❄️</h2>
+                <div class="special-grid">
+                    <div class="special-card">
+                        <div class="special-icon">🎁</div>
+                        <h3>Holiday Bundle</h3>
+                        <p>Buy 2 Get 1 Free on all Winter Wear! Limited time offer.</p>
+                    </div>
+                    <div class="special-card">
+                        <div class="special-icon">✨</div>
+                        <h3>New Year Sparkle</h3>
+                        <p>Flat 25% OFF on our exclusive Party Collection. Shine bright!</p>
+                    </div>
+                    <div class="special-card">
+                        <div class="special-icon">🚚</div>
+                        <h3>Free Shipping</h3>
+                        <p>On all orders above ₹1,500 until January 5th. Shop now!</p>
                     </div>
                 </div>
             </div>
